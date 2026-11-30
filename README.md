@@ -6,13 +6,12 @@ the Rust port of LaTeXML that arXiv's ar5iv conversions run on.
 
 ## Recommended Build
 
-Use the published dockerhub image (under a Unix OS) as (the `2512.17` image predates the move to latexml-oxide and runs
-Perl LaTeXML; the local build below uses the latexml-oxide 0.8.0 release):
+Use the published dockerhub image (under a Unix OS), built on the latexml-oxide 0.8.0 release, as:
 
 ```bash
 $ docker run -v "$(pwd)":/docdir -w /docdir \
              --user "$(id -u):$(id -g)" \
-             latexml/ar5ivist:2512.17 --source=main.tex --destination=html/main.html
+             latexml/ar5ivist:2611.30 --source=main.tex --destination=html/main.html
 ```
 
 Grab a tea or coffee: the average conversion of an arXiv document today takes ~2 minutes, but ar5iv uses a max timeout of upto ~45 minutes.
